@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <stdlib.h> // Para o system("clear")
+#include <stdlib.h> 
 
 int main() {
     float reais = 0, resultado = 0;
@@ -7,13 +7,12 @@ int main() {
     int opcao = 0;
     int continuar = 1;
 
-    // Taxas fixas de exemplo:
-    float btc = 350000.00;   // 1 BTC = 350.000 reais
-    float eth = 18000.00;    // 1 ETH = 18.000 reais
-    float sol = 650.00;      // 1 SOL = 650 reais
+    float btc = 350000.00;   
+    float eth = 18000.00;    
+    float sol = 650.00;      
 
     while (continuar) {
-        system("clear"); // Se usar Windows, troque por system("cls");
+        system("clear"); 
 
         printf("-----------------------------------------------\n");
         printf("|         CONVERSOR DE CRIPTOMOEDAS           |\n");
